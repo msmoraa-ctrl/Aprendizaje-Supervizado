@@ -1,0 +1,58 @@
+{
+  "proyecto": "Codigos postales: provincias Norte/Sur (datos simulados)",
+  "registros": 800,
+  "semilla": 42,
+  "clases": [
+    "Norte",
+    "Sur"
+  ],
+  "caracteristicas": [
+    "zona_postal",
+    "distancia_limite_km"
+  ],
+  "ganador_test": "Regresion Logistica",
+  "modelos": {
+    "Regresion Logistica": {
+      "accuracy": 0.945,
+      "precision_macro": 0.9461152882205515,
+      "recall_macro": 0.9450000000000001,
+      "f1_macro": 0.9449656035021888,
+      "matriz_confusion": [
+        [
+          92,
+          8
+        ],
+        [
+          3,
+          97
+        ]
+      ],
+      "mejor_C": {
+        "logisticregression__C": 10
+      },
+      "f1_macro_validacion_cruzada": 0.9382873294848093,
+      "reporte_clasificacion": "              precision    recall  f1-score   support\n\n       Norte       0.97      0.92      0.94       100\n         Sur       0.92      0.97      0.95       100\n\n    accuracy                           0.94       200\n   macro avg       0.95      0.95      0.94       200\nweighted avg       0.95      0.94      0.94       200\n"
+    },
+    "SVM lineal": {
+      "accuracy": 0.935,
+      "precision_macro": 0.9353918526674007,
+      "recall_macro": 0.935,
+      "f1_macro": 0.9349853717086345,
+      "matriz_confusion": [
+        [
+          92,
+          8
+        ],
+        [
+          5,
+          95
+        ]
+      ],
+      "mejor_C": {
+        "svc__C": 0.1
+      },
+      "f1_macro_validacion_cruzada": 0.9466247153814203,
+      "reporte_clasificacion": "              precision    recall  f1-score   support\n\n       Norte       0.95      0.92      0.93       100\n         Sur       0.92      0.95      0.94       100\n\n    accuracy                           0.94       200\n   macro avg       0.94      0.94      0.93       200\nweighted avg       0.94      0.94      0.93       200\n"
+    }
+  }
+}

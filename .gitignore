@@ -1,7 +1,9 @@
-__pycache__/
-.pytest_cache/
-.venv/
-outputs/
-*.pyc
-archive/*.csv
-archive/*.zip
+# Python environments and generated cache files
+**/.venv/
+**/__pycache__/
+**/.pytest_cache/
+*.py[cod]
+
+# Local datasets and archives
+**/archive/*.csv
+**/archive/*.zip
